@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="WORKSPACE 26 case study: exploratory Beaconcha.in Ethereum data-provider trial, evidence boundaries, and next verification steps.">
+<meta name="theme-color" content="#0b1020">
+<title>Ethereum Data-Provider Trial | WORKSPACE 26</title>
+<style>
+:root{color-scheme:dark;--bg:#0b1020;--panel:#121a2e;--text:#edf2ff;--muted:#a9b5ce;--line:#2b3854;--accent:#b9a7ff;--good:#9ce3c0;--warn:#f4d28b}
+*{box-sizing:border-box}body{margin:0;font:16px/1.7 system-ui,-apple-system,"Segoe UI",sans-serif;background:radial-gradient(ellipse at top,#182343 0,var(--bg) 55%);color:var(--text)}a{color:var(--accent);text-underline-offset:4px}.wrap{width:min(100% - 2rem,850px);margin:auto}header{padding:1.2rem 0;border-bottom:1px solid var(--line);font-weight:800;letter-spacing:.08em}.hero{padding:3.5rem 0 2rem}.eyebrow{color:var(--accent);font-size:.82rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase}h1{font-size:clamp(2rem,6vw,3.4rem);line-height:1.12;letter-spacing:-.04em;margin:.6rem 0}h2{font-size:1.35rem;margin-top:2rem}p,li{color:var(--muted)}.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:1.2rem;margin:1rem 0}.status{display:inline-block;border:1px solid var(--warn);color:var(--warn);border-radius:999px;padding:.2rem .65rem;font-size:.82rem}.actions{display:flex;gap:1rem;flex-wrap:wrap;margin:1.5rem 0}footer{margin-top:3rem;padding:1.5rem 0;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a href="/" style="text-decoration:none">WORKSPACE 26</a> / Engineering Case Study</div></header>
+<main class="wrap">
+<section class="hero">
+<div class="eyebrow">Ethereum Mainnet · External data-source research</div>
+<h1>Beaconcha.in data-provider trial</h1>
+<p>Documenting an exploratory dashboard/API trial as a potential read-only Ethereum reporting source for ZORANOVA26.</p>
+<span class="status">Exploratory — reproduction pending</span>
+</section>
+<section class="panel">
+<h2>What was explored</h2>
+<p>A Beaconcha.in dashboard/API trial was conducted by the project operator. The supplied dashboard screenshot showed validator-related reporting fields, including validator status, balance, rewards, APR, and network-level metrics.</p>
+<p>This public case study intentionally does not republish account-specific labels or balance figures. Dashboard values are time-sensitive and were not independently recalculated from chain data.</p>
+</section>
+<h2>Why it matters to ZORANOVA26</h2>
+<ul>
+<li>Potential external source for Ethereum validator and network reporting.</li>
+<li>Opportunity to demonstrate third-party API integration and structured data presentation.</li>
+<li>A useful test of source attribution, timestamping, field mapping, and reproducible evidence capture.</li>
+</ul>
+<h2>Evidence classification</h2>
+<div class="panel">
+<p><strong>Observed:</strong> a Beaconcha.in dashboard was supplied and its visible reporting fields were documented.</p>
+<p><strong>Operator-reported:</strong> an API trial was performed and data appeared in the dashboard.</p>
+<p><strong>Not yet independently reproducible:</strong> the exact endpoint, request parameters, HTTP status, sanitized JSON response, request timestamp, and repeatable test are not yet published.</p>
+</div>
+<h2>What this does not prove</h2>
+<ul>
+<li>Ownership or control of a validator by WORKSPACE 26 or the project operator.</li>
+<li>Ownership of any ETH balance or rewards displayed by the dashboard.</li>
+<li>That displayed funds are withdrawable or accessible.</li>
+<li>A production Beaconcha.in integration in ZORANOVA26.</li>
+<li>A partnership, endorsement, certification, or grant from Beaconcha.in.</li>
+</ul>
+<h2>Next verification steps</h2>
+<ol>
+<li>Identify the exact official API endpoint and HTTP method used.</li>
+<li>Capture a sanitized request and response, with API keys, tokens, cookies, and personal identifiers removed.</li>
+<li>Record the request timestamp in UTC and the HTTP status.</li>
+<li>Map selected response fields to dashboard fields and note discrepancies.</li>
+<li>Add automated tests using a sanitized fixture; CI must not depend on a live API key.</li>
+<li>Only then reclassify the integration as independently reproduced.</li>
+</ol>
+<h2>References</h2>
+<ul>
+<li><a href="https://beaconcha.in/">Beaconcha.in</a></li>
+<li><a href="https://github.com/kiko1842">WORKSPACE 26 GitHub profile</a></li>
+<li><a href="https://github.com/kiko1842/kiko1842.github.io">Public portfolio source repository</a></li>
+</ul>
+<div class="actions"><a href="/" >← Back to WORKSPACE 26</a><a href="https://github.com/kiko1842">GitHub profile</a></div>
+</main>
+<footer><div class="wrap">Independent project. Evidence status is stated explicitly; exploratory research is not represented as a completed production integration.</div></footer>
+</body></html>
