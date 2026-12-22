@@ -32,12 +32,12 @@ section{padding:1.3rem 0 2rem}.grid{display:grid;grid-template-columns:repeat(au
 <section aria-labelledby="verified"><h2 id="verified">Verified technical foundation</h2><div class="grid">
 <article class="card"><span class="status">Tested</span><h3>Base Mainnet</h3><p>Base RPC connectivity verified with Chain ID <code>8453</code>, using Alchemy as the RPC provider.</p></article>
 <article class="card"><span class="status">Deployed</span><h3>Read-only API</h3><p>A Cloudflare Workers service provides <code>GET /health</code> and <code>GET /tx/{transaction_hash}</code> for transaction and receipt retrieval.</p></article>
-<article class="card"><span class="status">7 tests passed</span><h3>Regression checks</h3><p>Seven local regression tests passed for the documented transaction-verification service.</p></article>
+<article class="card"><span class="status">Local + CI</span><h3>Regression checks</h3><p>Seven local regression tests were previously recorded. GitHub Actions API test runs have since completed successfully for the PR #7 merge commit and PR #9 head commit.</p></article>
 </div><p>These are specific documented engineering results, not a claim that the complete ZORANOVA26 product is finished or publicly available.</p></section>
 <section aria-labelledby="integrations"><h2 id="integrations">Integrations and status</h2><div class="grid">
 <article class="card"><span class="status">Existing foundation</span><h3>Alchemy + Cloudflare</h3><p>Used for Base Mainnet RPC access and the deployed read-only transaction-verification service.</p></article>
 <article class="card"><span class="status muted-status">In progress</span><h3>Circle Wallets</h3><p>Circle support confirmed Mainnet eligibility for the reviewed developer account and identified Base (<code>BASE</code>) and Arc (<code>ARC</code>) support. The application integration and wallet-creation workflow still require implementation and testing. No project Circle wallet is claimed as created or funded.</p></article>
-<article class="card"><span class="status muted-status">Research / planned</span><h3>Additional networks</h3><p>Polygon and other network coverage will be claimed only when a working integration is demonstrated and documented.</p></article>
+<article class="card"><span class="status muted-status">Merged; live check pending</span><h3>Sequence Indexer</h3><p>Read-only balance routes for Polygon and Sequence-supported EVM networks, including validated pagination. Live credentialed provider verification remains pending. This does not establish Aptos or Solana support.</p></article>
 </div></section>
 <section aria-labelledby="roadmap"><h2 id="roadmap">Next milestones</h2><ol>
 <li>Consolidate and document the existing Base transaction-verification API and test evidence.</li>
