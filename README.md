@@ -24,6 +24,10 @@ The site presents the product direction, technical evidence, integration maturit
 
 These statements describe specific documented engineering work. They do not imply that the complete product is finished or that every route is currently available to the public.
 
+## API documentation roadmap
+
+- [ZORANOVA26 API documentation and Scalar Registry roadmap](https://kiko1842.github.io/zoranova26-api-roadmap.html) — OpenAPI preparation, Registry evaluation gates, evidence status, and security controls.
+
 ## Public case study
 
 - [Beaconcha.in Ethereum data-provider trial](https://kiko1842.github.io/beaconchain-api-trial.html) — exploratory dashboard/API research, clearly separated from verified production integrations and ownership claims.
