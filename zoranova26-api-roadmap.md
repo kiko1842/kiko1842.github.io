@@ -1,7 +1,7 @@
 # ZORANOVA26 API Documentation & Scalar Registry Roadmap
 
 **WORKSPACE 26 · ZORANOVA26**  
-**Status:** Preparation and evaluation  
+**Status:** Scalar Registry v1.0.1 published; validation and integration review remain  
 **Last updated:** 2026-12-23
 
 ## Overview
@@ -81,6 +81,25 @@ The presence of this roadmap is evidence of planned documentation work, not proo
 
 Never publish API keys, `SEQUENCE_PROJECT_ACCESS_KEY`, RPC credentials, OAuth tokens, private keys, seed phrases, or recovery phrases. Do not enable write access, automated deployment, or paid subscriptions as part of the initial evaluation.
 
+
+
+## Verified Scalar Registry publication — 2026-12-24
+
+**Completed:** The ZORANOVA26 OpenAPI document was imported into Scalar Registry and published as version **v1.0.1**, set as the current version. The public Registry documentation page was opened successfully and visually displayed the API overview, Health operations, transaction and balance routes, and request/response examples.
+
+This is evidence of successful import, publication, and page rendering. It is not proof that every live endpoint or credentialed provider route has been independently tested. Separate OpenAPI validator results are still pending.
+
+### Updated status
+- [x] Import OpenAPI document into Scalar Registry.
+- [x] Publish version v1.0.1 as current.
+- [x] Verify that the public Registry documentation page renders.
+- [ ] Independently validate the OpenAPI 3.1 specification.
+- [ ] Verify live endpoint behavior, especially credentialed Sequence provider routes.
+- [ ] Review GitHub integration permissions before connecting. Scalar Support says its GitHub app requires write access; no repository connection has been made.
+- [ ] Decide whether GitHub synchronization is needed after the successful standalone import.
+
+Scalar Support also confirmed that no startup program is currently available, and that new teams receive a 7-day Pro trial with a Free plan available. This does not constitute a funding, partnership, or revenue commitment.
+
 ## Change log
 
-- 2026-12-23 — Initial public roadmap page prepared and linked to the GitHub OpenAPI and roadmap artifacts.
+- 2026-12-23 — Initial public roadmap page prepared and linked to the GitHub OpenAPI and roadmap artifacts.\n- 2026-12-24 — Scalar Registry v1.0.1 published and public documentation page visually verified.
